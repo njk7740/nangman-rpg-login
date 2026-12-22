@@ -1,0 +1,9 @@
+html,body{margin:0;height:100%}
+body{display:flex;align-items:center;justify-content:center;background:#17141f;color:#e8e4f0;font:18px/1.6 system-ui,"Malgun Gothic","Apple SD Gothic Neo",sans-serif}
+main{box-sizing:border-box;width:min(92vw,420px);padding:32px 24px;text-align:center;background:#211d2c;border:2px solid #5a5470}
+h1{margin:0 0 12px;color:#f2c14e;font-size:30px}
+p{margin:12px 0}
+a{display:block;margin:20px 0 8px;padding:16px;background:#4b4266;border:2px solid #8a83a3;color:#fff;text-decoration:none;font-weight:700}
+a[hidden],p[hidden]{display:none}
+a:focus-visible{outline:3px solid #f2c14e;outline-offset:3px}
+#hint{color:#a49fb5;font-size:15px}
